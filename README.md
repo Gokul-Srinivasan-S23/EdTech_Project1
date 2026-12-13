@@ -86,10 +86,10 @@ EdTech/
 pip install -r requirements.txt
 ```
 
-###  Set Login Credentials (test_data.json)
+###  Set Login Credentials (config.py)
 
-$env:GUVI_EMAIL="your-email@example.com"
-$env:GUVI_PASSWORD="your-password"
+$env:GUVI_EMAIL="your email"
+$env:GUVI_PASSWORD="your password"
 
 
 ## How to Run the Tests
