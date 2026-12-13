@@ -1,0 +1,114 @@
+2026-12-13 15:10:46,926 - INFO - conftest - Starting chrome driver (headless=False) for test_url
+2026-12-13 15:10:51,446 - INFO - tests.test_homepage - Starting TC-1: URL Test
+2026-12-13 15:10:51,448 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:10:52,997 - INFO - tests.test_homepage - TC-1: URL Test Passed
+2026-12-13 15:10:53,001 - INFO - conftest - Closing driver for test_url
+2026-12-13 15:10:55,375 - INFO - conftest - Starting chrome driver (headless=False) for test_title
+2026-12-13 15:10:58,784 - INFO - tests.test_homepage - Starting TC-2: Title Test
+2026-12-13 15:10:58,785 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:11:01,389 - INFO - tests.test_homepage - TC-2: Title Test Passed
+2026-12-13 15:11:01,391 - INFO - conftest - Closing driver for test_title
+2026-12-13 15:11:03,842 - INFO - conftest - Starting chrome driver (headless=False) for test_login_button
+2026-12-13 15:11:06,015 - INFO - tests.test_homepage - Starting TC-3: Login Button Test
+2026-12-13 15:11:06,015 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:11:07,459 - INFO - HomePage - Clicked element: ('xpath', "//button[@id='login-btn']")
+2026-12-13 15:11:12,896 - INFO - tests.test_homepage - TC-3: Login Button Test Passed
+2026-12-13 15:11:12,898 - INFO - conftest - Closing driver for test_login_button
+2026-12-13 15:11:15,436 - INFO - conftest - Starting chrome driver (headless=False) for test_signup_button
+2026-12-13 15:11:17,588 - INFO - tests.test_homepage - Starting TC-4: Sign-Up Button Test
+2026-12-13 15:11:17,589 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:11:18,963 - INFO - HomePage - Clicked element: ('xpath', "//button[normalize-space()='Sign up']")
+2026-12-13 15:11:24,875 - INFO - tests.test_homepage - TC-4: Sign-Up Button Test Passed
+2026-12-13 15:11:24,877 - INFO - conftest - Closing driver for test_signup_button
+2026-12-13 15:11:27,310 - INFO - conftest - Starting chrome driver (headless=False) for test_signup_page
+2026-12-13 15:11:29,222 - INFO - tests.test_homepage - Starting TC-5: Sign-Up Page Test
+2026-12-13 15:11:29,224 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:11:30,435 - INFO - HomePage - Clicked element: ('xpath', "//button[normalize-space()='Sign up']")
+2026-12-13 15:11:35,711 - INFO - tests.test_homepage - TC-5: Sign-Up Page Test Passed
+2026-12-13 15:11:35,713 - INFO - conftest - Closing driver for test_signup_page
+2026-12-13 15:11:38,122 - INFO - conftest - Starting chrome driver (headless=False) for test_menu
+2026-12-13 15:11:39,986 - INFO - tests.test_homepage - Starting TC-8: Menu Test
+2026-12-13 15:11:39,987 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:11:41,180 - INFO - tests.test_homepage - TC-8: Menu Test Passed
+2026-12-13 15:11:41,181 - INFO - conftest - Closing driver for test_menu
+2026-12-13 15:11:43,502 - INFO - conftest - Starting chrome driver (headless=False) for test_chat_bot
+2026-12-13 15:11:46,405 - INFO - tests.test_homepage - Starting TC-9: Dobby Chatbot Test
+2026-12-13 15:11:46,406 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:11:59,900 - INFO - tests.test_homepage - TC-9: Dobby Chatbot Test Passed
+2026-12-13 15:11:59,901 - INFO - conftest - Closing driver for test_chat_bot
+2026-12-13 15:12:02,399 - INFO - conftest - Starting chrome driver (headless=False) for test_valid_login
+2026-12-13 15:12:04,861 - INFO - conftest - Closing driver for test_valid_login
+2026-12-13 15:12:07,149 - INFO - conftest - Starting chrome driver (headless=False) for test_invalid_login
+2026-12-13 15:12:08,979 - INFO - tests.test_login - Starting TC-7: Invalid Login Test
+2026-12-13 15:12:08,983 - INFO - LoginPage - Opening URL: https://www.guvi.in/sign-in/
+2026-12-13 15:12:14,725 - INFO - LoginPage - Entered text into element: ('id', 'email')
+2026-12-13 15:12:15,161 - INFO - LoginPage - Entered text into element: ('id', 'password')
+2026-12-13 15:12:15,543 - INFO - LoginPage - Clicked element: ('id', 'login-btn')
+2026-12-13 15:12:15,697 - INFO - tests.test_login - TC-7: Invalid Login Test Passed (Incorrect Email or Password)
+2026-12-13 15:12:15,698 - INFO - conftest - Closing driver for test_invalid_login
+2026-12-13 15:12:18,073 - INFO - conftest - Starting chrome driver (headless=False) for test_logout
+2026-12-13 15:12:20,198 - INFO - conftest - Closing driver for test_logout
+2026-12-13 15:24:36,307 - INFO - conftest - Starting chrome driver (headless=False) for test_url
+2026-12-13 15:24:38,911 - INFO - tests.test_homepage - Starting TC-1: URL Test
+2026-12-13 15:24:38,914 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:24:40,196 - INFO - tests.test_homepage - TC-1: URL Test Passed
+2026-12-13 15:24:40,200 - INFO - conftest - Closing driver for test_url
+2026-12-13 15:24:42,656 - INFO - conftest - Starting chrome driver (headless=False) for test_title
+2026-12-13 15:24:44,591 - INFO - tests.test_homepage - Starting TC-2: Title Test
+2026-12-13 15:24:44,592 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:24:45,707 - INFO - tests.test_homepage - TC-2: Title Test Passed
+2026-12-13 15:24:45,709 - INFO - conftest - Closing driver for test_title
+2026-12-13 15:24:48,070 - INFO - conftest - Starting chrome driver (headless=False) for test_login_button
+2026-12-13 15:24:50,528 - INFO - tests.test_homepage - Starting TC-3: Login Button Test
+2026-12-13 15:24:50,529 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:24:52,161 - INFO - HomePage - Clicked element: ('xpath', "//button[@id='login-btn']")
+2026-12-13 15:24:57,822 - INFO - tests.test_homepage - TC-3: Login Button Test Passed
+2026-12-13 15:24:57,824 - INFO - conftest - Closing driver for test_login_button
+2026-12-13 15:25:00,253 - INFO - conftest - Starting chrome driver (headless=False) for test_signup_button
+2026-12-13 15:25:02,070 - INFO - tests.test_homepage - Starting TC-4: Sign-Up Button Test
+2026-12-13 15:25:02,070 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:25:03,457 - INFO - HomePage - Clicked element: ('xpath', "//button[normalize-space()='Sign up']")
+2026-12-13 15:25:09,252 - INFO - tests.test_homepage - TC-4: Sign-Up Button Test Passed
+2026-12-13 15:25:09,254 - INFO - conftest - Closing driver for test_signup_button
+2026-12-13 15:25:11,697 - INFO - conftest - Starting chrome driver (headless=False) for test_signup_page
+2026-12-13 15:25:13,656 - INFO - tests.test_homepage - Starting TC-5: Sign-Up Page Test
+2026-12-13 15:25:13,656 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:25:15,407 - INFO - HomePage - Clicked element: ('xpath', "//button[normalize-space()='Sign up']")
+2026-12-13 15:25:22,253 - INFO - tests.test_homepage - TC-5: Sign-Up Page Test Passed
+2026-12-13 15:25:22,269 - INFO - conftest - Closing driver for test_signup_page
+2026-12-13 15:25:24,772 - INFO - conftest - Starting chrome driver (headless=False) for test_menu
+2026-12-13 15:25:27,286 - INFO - tests.test_homepage - Starting TC-8: Menu Test
+2026-12-13 15:25:27,287 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:25:28,677 - INFO - tests.test_homepage - TC-8: Menu Test Passed
+2026-12-13 15:25:28,679 - INFO - conftest - Closing driver for test_menu
+2026-12-13 15:25:30,990 - INFO - conftest - Starting chrome driver (headless=False) for test_chat_bot
+2026-12-13 15:25:32,948 - INFO - tests.test_homepage - Starting TC-9: Dobby Chatbot Test
+2026-12-13 15:25:32,949 - INFO - HomePage - Opening URL: https://www.guvi.in
+2026-12-13 15:25:46,012 - INFO - tests.test_homepage - TC-9: Dobby Chatbot Test Passed
+2026-12-13 15:25:46,014 - INFO - conftest - Closing driver for test_chat_bot
+2026-12-13 15:25:48,506 - INFO - conftest - Starting chrome driver (headless=False) for test_valid_login
+2026-12-13 15:25:50,602 - INFO - tests.test_login - Starting TC-6: Valid Login Test
+2026-12-13 15:25:50,606 - INFO - LoginPage - Opening URL: https://www.guvi.in/sign-in/
+2026-12-13 15:25:57,116 - INFO - LoginPage - Entered text into element: ('id', 'email')
+2026-12-13 15:25:57,468 - INFO - LoginPage - Entered text into element: ('id', 'password')
+2026-12-13 15:25:57,944 - INFO - LoginPage - Clicked element: ('id', 'login-btn')
+2026-12-13 15:26:10,765 - INFO - tests.test_login - TC-6: Valid Login Test Passed
+2026-12-13 15:26:10,767 - INFO - conftest - Closing driver for test_valid_login
+2026-12-13 15:26:13,247 - INFO - conftest - Starting chrome driver (headless=False) for test_invalid_login
+2026-12-13 15:26:15,061 - INFO - tests.test_login - Starting TC-7: Invalid Login Test
+2026-12-13 15:26:15,062 - INFO - LoginPage - Opening URL: https://www.guvi.in/sign-in/
+2026-12-13 15:26:20,577 - INFO - LoginPage - Entered text into element: ('id', 'email')
+2026-12-13 15:26:20,925 - INFO - LoginPage - Entered text into element: ('id', 'password')
+2026-12-13 15:26:21,302 - INFO - LoginPage - Clicked element: ('id', 'login-btn')
+2026-12-13 15:26:21,546 - INFO - tests.test_login - TC-7: Invalid Login Test Passed (Incorrect Email or Password)
+2026-12-13 15:26:21,548 - INFO - conftest - Closing driver for test_invalid_login
+2026-12-13 15:26:23,959 - INFO - conftest - Starting chrome driver (headless=False) for test_logout
+2026-12-13 15:26:25,799 - INFO - tests.test_logout - Starting TC-10: Logout Test
+2026-12-13 15:26:25,800 - INFO - LoginPage - Opening URL: https://www.guvi.in/sign-in/
+2026-12-13 15:26:31,264 - INFO - LoginPage - Entered text into element: ('id', 'email')
+2026-12-13 15:26:31,723 - INFO - LoginPage - Entered text into element: ('id', 'password')
+2026-12-13 15:26:32,406 - INFO - LoginPage - Clicked element: ('id', 'login-btn')
+2026-12-13 15:26:45,060 - INFO - DashboardPage - Clicked element: ('xpath', "//div[contains(@class,'account-box-toggler')]")
+2026-12-13 15:26:45,848 - INFO - DashboardPage - Clicked element: ('id', 'signout')
+2026-12-13 15:26:47,465 - INFO - tests.test_logout - TC-10: Logout Test Passed
+2026-12-13 15:26:47,467 - INFO - conftest - Closing driver for test_logout
