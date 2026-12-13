@@ -104,5 +104,5 @@ pytest -v --html=reports/test_report.html --self-contained-html
 
 ## Viewing Logs, Reports & Screenshots
 
-1. **HTML Test Report**: Open `reports/test_report.html` in any web browser (Chrome/Edge) to inspect pass/fail status, test duration, and logs.
+1. **HTML Test Report**: Open `reports/test_report.html` in web browser to inspect pass/fail status, test duration, and logs.
 2. **Execution Logs**: Open `logs/automation.log` to see detailed timestamped steps for every test case.
