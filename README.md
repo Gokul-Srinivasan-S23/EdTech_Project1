@@ -1,108 +1,143 @@
-# EdTech Web Automation Project (HCL GUVI)
+# EdTech Automation Testing Framework
 
-## Project Title
-Automation Testing of HCL GUVI Application
+> Automated UI and functional testing framework for **HCL GUVI** ([https://www.guvi.in](https://www.guvi.in)) built with **Python**, **Selenium WebDriver**, and **Pytest** using the **Page Object Model (POM)**.
+
+---
 
 ## Objective
-   Automate HCL GUVI Application [https://www.guvi.in] with Selenium + Pytest automation framework built using the **Page Object Model (POM)** design pattern to test UI functionalities, functional flow and Chat assistant.
+
+Automate functional testing of the HCL GUVI web application by simulating user actions and validating:
+- Homepage availability, title, and navigation flows
+- Header menu visibility and Dobby Assistant chat widget presence
+- Positive and negative login scenarios, onboarding modal handling, and logout
 
 ---
 
-## Project Overview
+## Features
 
-This project automates 10 functional test cases (**TC-1 to TC-10**) on the GUVI web application:
-- Checking if the website loads properly and has the right page title
-- Verifying Login and Sign-Up buttons and page navigation
-- Validating navigation menu items (`Courses`, `LIVE Classes`, `Practice`)
-- Checking if the Dobby Assistant chat widget appears on the homepage
-- Testing Login (with valid and invalid credentials) and Logout flows
-
----
-
-## Tools & Technologies Used
-
-- **Python 3** — Programming language
-- **Selenium WebDriver** — Browser automation (Chrome, Firefox, Edge, Safari)
-- **Pytest** — Test runner and assertions
-- **pytest-html** — Generates clean HTML test reports
-- **Logging** — Saves step-by-step execution logs to a file
+- **Functional Coverage**: URL & title checks, Login/Sign-Up buttons, menu items, Dobby Assistant widget, valid/invalid login, and logout.
+- **Page Object Model (POM)**: Clean OOP design with a single locator property per element.
+- **Cross-Browser Support**: Run tests on `chrome`, `firefox`, `edge`, or `safari` (with optional `--headless` mode).
+- **Resilient Execution**: Explicit waits, exception handling, and automatic post-login onboarding popup handling.
+- **Reporting & Logging**: Generates self-contained HTML reports (`pytest-html`) and execution logs (`reports/automation.log`).
 
 ---
 
-## Folder Structure
+## Project Structure
 
-
+```text
 EdTech/
-├── config/
-│   ├── config.ini                 # Website URLs, default browser, and wait timeouts
-│   └── test_data.json             # Expected titles/URLs, menu names, and login test data
-├── pages/                         # Page Object Model (one class per web page)
-│   ├── base_page.py               # Common Selenium methods (open, click, type, wait)
-│   ├── home_page.py               # Homepage elements & actions
-│   ├── login_page.py              # Login form elements & error message reader
-│   ├── register_page.py           # Sign-Up page validation
-│   └── dashboard_page.py          # Post-login profile menu, onboarding popup & logout
-├── tests/
-│   ├── conftest.py                # Opens/closes browser & takes screenshot if a test fails
-│   ├── test_home_navigation.py    # Tests TC-1, TC-2, TC-3, TC-4, TC-5, TC-8, TC-9
-│   └── test_authentication.py     # Tests TC-6, TC-7, TC-10
-├── utilities/
-│   ├── custom_logger.py           # Writes logs to logs/automation.log
-│   └── read_properties.py         # Reads settings from config.ini and test_data.json
-├── logs/
-│   └── automation.log             # log file
-├── reports/
-│   └── test_report.html           #HTML test report
+├── pages/                             # Page Object classes (locators & actions)
+│   ├── __init__.py
+│   ├── base_page.py
+│   ├── home_page.py
+│   ├── login_page.py
+│   └── dashboard_page.py
+│
+├── tests/                             # Pytest test suite (TC-1 to TC-10)
+│   ├── __init__.py
+│   ├── test_homepage.py
+│   ├── test_login.py
+│   └── test_logout.py
+│
+├── utils/                             # Config, WebDriver factory & logger
+│   ├── __init__.py
+│   ├── config.py
+│   ├── driver_factory.py
+│   └── logger.py
+│
+├── reports/                           # Test reports & execution logs
+│   ├── automation.log
+│   └── EdTech_Project1_test_report.html
+│
+├── conftest.py                        # Pytest fixture & CLI browser options
+├── pytest.ini                         # Pytest discovery & default options
+├── requirements.txt                   # Project dependencies
 ├── .gitignore
-├── requirements.txt
 └── README.md
 ```
 
 ---
 
-## Test Cases Covered
+## Technologies Used
 
-| Test ID | What It Checks | Type |
-| --- | --- | --- |
-| **TC-1** | Opens `https://www.guvi.in` and checks the URL loads without error | Positive |
-| **TC-2** | Verifies the homepage browser title matches the expected title | Positive |
-| **TC-3** | Checks the **Login** button is visible, clickable, and opens `/sign-in/` | Positive |
-| **TC-4** | Checks the **Sign up** button is visible, clickable, and opens `/register/` | Positive |
-| **TC-5** | Verifies `/register/` loads properly with Name, Email, Password, and Mobile fields | Positive |
-| **TC-6** | Logs in with valid credentials and verifies the user reaches the dashboard | Positive |
-| **TC-7** | Tests wrong email/password, malformed email, and empty fields; verifies error message appears | Negative |
-| **TC-8** | Checks `Courses`, `LIVE Classes`, and `Practice` menu items are visible and clickable | Positive |
-| **TC-9** | Verifies the Dobby Assistant chat widget loads and is visible on the homepage | Positive |
-| **TC-10** | Logs in, opens the user profile dropdown, clicks Sign Out, and verifies logout | Positive |
-
+| Technology | Purpose |
+| --- | --- |
+| **Python 3** | Core programming language |
+| **Selenium WebDriver** | Browser automation (via built-in Selenium Manager) |
+| **Pytest** | Test runner and assertions |
+| **Pytest-HTML** | Self-contained HTML test report generation |
+| **Python Logging** | Step-by-step execution logging |
+| **Git & GitHub** | Version control and repository hosting |
 
 ---
 
-## Steps to Run
+## Design Pattern
 
+This project uses the **Page Object Model (POM)** design pattern:
+- Each web page (`HomePage`, `LoginPage`, `DashboardPage`) has its own class inheriting common Selenium helpers from `BasePage`.
+- Each UI element uses a single locator property, keeping test files clean, readable, and easy to maintain.
 
-### Install Required Packages
-``` bash
+---
+
+## Test Cases Covered
+
+| # | Test Case | Description |
+| --- | --- | --- |
+| **1** | **URL Validation (`TC-1`)** | Opens `https://www.guvi.in` and verifies the page loads completely without errors. |
+| **2** | **Page Title Validation (`TC-2`)** | Checks that the homepage browser title matches the expected title. |
+| **3** | **Login Button Validation (`TC-3`)** | Confirms the **Login** button is visible, clickable, and navigates to `/sign-in`. |
+| **4** | **Sign-Up Button Validation (`TC-4`)** | Confirms the **Sign up** button is visible, clickable, and navigates to `/register`. |
+| **5** | **Sign-Up Page Navigation (`TC-5`)** | Verifies clicking **Sign up** redirects cleanly to `https://www.guvi.in/register`. |
+| **6** | **Valid Login (`TC-6`)** | Logs in with valid credentials and verifies the user reaches the dashboard. |
+| **7** | **Invalid Login (`TC-7`)** | Enters wrong credentials, confirms login fails, and checks the error message. |
+| **8** | **Menu Validation (`TC-8`)** | Checks that `Courses`, `LIVE Classes`, and `Practice` menus are visible. |
+| **9** | **Dobby Assistant Validation (`TC-9`)** | Verifies the Dobby Assistant chat widget is displayed on the homepage. |
+| **10** | **Logout Validation (`TC-10`)** | Logs in, opens the profile menu, clicks **Sign Out**, and confirms logout. |
+
+---
+
+## How to Run
+
+### 1. Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-###  Set Login Credentials (config.py)
+### 2. Set Valid Credentials *(Required for TC-6 & TC-10)*
 
-$env:GUVI_EMAIL="your email"
-$env:GUVI_PASSWORD="your password"
+Set your GUVI credentials in PowerShell before running tests:
 
-
-## How to Run the Tests
-
-### Run All Tests and Generate the HTML Report
-```bash
-pytest -v --html=reports/test_report.html --self-contained-html
+```powershell
+$env:GUVI_EMAIL="your-email@example.com"
+$env:GUVI_PASSWORD="your-password"
 ```
 
+### 3. Run the Tests
+
+Run the full suite (defaults to Chrome):
+
+```bash
+pytest
+```
+
+Run with a specific browser or headless mode:
+
+```bash
+pytest --browser=edge
+pytest --browser=chrome --headless=true
+```
+
+### 4. Generate HTML Report
+
+```bash
+pytest --html=reports/EdTech_Project1_test_report.html --self-contained-html
+```
 
 ---
 
-## Viewing Logs, Reports & Screenshots
+## Test Report & Logs
 
-1. **HTML Test Report**: Open `reports/test_report.html` in web browser to inspect pass/fail status, test duration, and logs.
-2. **Execution Logs**: Open `logs/automation.log` to see detailed timestamped steps for every test case.
+- **HTML Report**: Open `reports/EdTech_Project1_test_report.html` in any browser to view pass/fail results and share via Google Drive.
+- **Execution Logs**: Open `reports/automation.log` to review timestamped steps for every test run.
